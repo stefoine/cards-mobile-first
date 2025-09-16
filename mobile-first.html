@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards Mobile-First</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double:wght@100..900&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            display: block;
+            flex-direction: column;
+            text-align: center;
+            font-family: "Bitcount Prop Double", system-ui;
+        }
+
+        article {
+            border: 3px solid black;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 15px;
+        }
+
+        main {
+            text-align: center;
+        }
+
+        @media (min-width: 601px) {
+            main {
+                display: flex;
+                flex-direction: row;
+                text-align: center;
+                padding: 10px;
+                margin: 10px;
+            }
+            article {
+                text-align: center;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <h1>This is The Primary Color Cards</h1>
+    <main>
+        <article style="background-color: rgb(255, 103, 103);">
+            <h2>Red Card</h2>
+            <p>blood, rose, apple</p>
+            <button>RED</button>
+        </article>
+
+        <article style="background-color: rgb(255, 255, 120);">
+            <h2>Yellow Card</h2>
+            <p>sun, mango, sunflower</p>
+            <button>YELLOW</button>
+        </article>
+
+        <article style="background-color: rgb(54, 125, 255);">
+            <h2>Blue Card</h2>
+            <p>blueberry, water, cloud</p>
+            <button>BLUE</button>
+        </article>
+    </main>
+</body>
+</html>
